@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban</title>
+    <link rel="stylesheet" href="assessment.css">
+</head>
+<body>
+    <div class="buttons"id="first-section">
+        <div class="button" id="kanban-view">Kanban view</div>
+        <div class="button" id="list-view">List view</div>
+        <div class="button" id="timeline-view">Timeline view</div>
+    </div>
+    <hr>
+    <div class="kanban view">
+        <h2>Kanban Board</h2>
+        <div id="kanban">
+            <div class="kanban-column" id="todo">
+                <h4>To Do</h4>
+                <div class="kanban-card">
+                    <div class="line first">
+                        <div class="task-name">doing</div>
+                        <div class="priority">high</div>
+                    </div>
+                    <div class="line second">
+                        <div class="person-name">ZA</div>
+                        <div class="due-date">april 15</div>
+                    </div>
+                </div>
+                <div class="kanban-card">Task 2</div>
+            </div>
+            <div class="kanban-column" id="in-progress">
+                <h4>In Progress</h4>
+                <div class="kanban-card">Task 3</div>
+                <div class="kanban-card">Task 7</div>
+            </div>
+            <div class="kanban-column" id="in-review">
+                <h4>In-review</h4>
+                <div class="kanban-card">Task 4</div>
+                <div class="kanban-card">Task 8</div>
+            </div>
+            <div class="kanban-column" id="done">
+                <h4>Done</h4>
+                <div class="kanban-card">Task 5</div>
+                <div class="kanban-card">Task 6</div>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <div class="list view">
+        <table class="list-table">
+            <tr>
+                <th colspan="4"><h3>Task List</h3></th>
+            </tr>
+            <tr>
+                <td>Task</td>
+                <td>Priority</td>
+                <td>Due Date</td>
+                <td>Status</td>
+            </tr>
+            <tr>
+                <td>Task 1</td>
+                <td><select>
+                    <option value="high">High</option>
+                    <option value="medium">Medium</option>
+                    <option value="low">Low</option>
+                </select></td>
+                <td><input type="date"></td>
+                <td><select>
+                    <option value="todo">To Do</option>
+                    <option value="in-progress">In Progress</option>
+                    <option value="in-review">In-review</option>
+                    <option value="done">Done</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td>Task 2</td>
+                <td><select>
+                    <option value="high">High</option>
+                    <option value="medium">Medium</option>
+                    <option value="low">Low</option>
+                </select></td>
+                <td><input type="date"></td>
+                <td><select>
+                    <option value="todo">To Do</option>
+                    <option value="in-progress">In Progress</option>
+                    <option value="in-review">In-review</option>
+                    <option value="done">Done</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td>Task 3</td>
+                <td><select>
+                    <option value="high">High</option>
+                    <option value="medium">Medium</option>
+                    <option value="low">Low</option>
+                </select></td>
+                <td><input type="date"></td>
+                <td><select>
+                    <option value="todo">To Do</option>
+                    <option value="in-progress">In Progress</option>
+                    <option value="in-review">In-review</option>
+                    <option value="done">Done</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td>Task 4</td>
+                <td><select>
+                    <option value="high">High</option>
+                    <option value="medium">Medium</option>
+                    <option value="low">Low</option>
+                </select></td>
+                <td><input type="date"></td>
+                <td><select>
+                    <option value="todo">To Do</option>
+                    <option value="in-progress">In Progress</option>
+                    <option value="in-review">In-review</option>
+                    <option value="done">Done</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td>Task 5</td>
+                <td><select>
+                    <option value="high">High</option>
+                    <option value="medium">Medium</option>
+                    <option value="low">Low</option>
+                </select></td>
+                <td><input type="date"></td>
+                <td><select>
+                    <option value="todo">To Do</option>
+                    <option value="in-progress">In Progress</option>
+                    <option value="in-review">In-review</option>
+                    <option value="done">Done</option>
+                </select></td>
+            </tr>
+        </table>
+    </div>
+    <hr>
+    <div class="timeline view">
+        <h3>Timeline View</h3>
+        <table class="timeline-table">
+            <tbody>
+                <th>
+                    <td>Task</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>2</td>
+                    <td>3</td>
+                    <td>4</td>
+                    <td>5</td>
+                    <td>6</td>
+                    <td>7</td>
+                    <td>8</td>
+                    <td>9</td>
+                    <td>10</td>
+                    <td>11</td>
+                    <td>12</td>
+                    <td>13</td>
+                    <td>14</td>
+                    <td>15</td>
+                    <td>16</td>
+                    <td>17</td>
+                    <td>18</td>
+                    <td>19</td>
+                    <td>20</td>
+                    <td>21</td>
+                    <td>22</td>
+                    <td>23</td>
+                    <td>24</td>
+                    <td>25</td>
+                    <td>26</td>
+                    <td>27</td>
+                    <td>28</td>
+                    <td>29</td>
+                    <td>30</td>
+                </th>
+                <tr>
+                    <td colspan="2">task 01</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td colspan="2">task 02</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr><td colspan="2">task 03</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td></tr>
+                <tr><td colspan="2">task 04</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td></tr>
+                <tr><td colspan="2">task 05</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td></tr>
+                <tr><td colspan="2">task 06s</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td></tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
